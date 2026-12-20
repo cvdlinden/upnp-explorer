@@ -1,6 +1,6 @@
 {
   "name": "test-ssdp",
-  "version": "1.6.4",
+  "version": "1.6.5",
   "description": "Testing Node with SSDP",
   "main": "index.js",
   "type": "module",
@@ -13,7 +13,7 @@
   "license": "GPL-3.0",
   "dependencies": {
     "express": "^4.22.3",
-    "fast-xml-parser": "^5.11.1"
+    "fast-xml-parser": "^5.12.1"
   },
   "devDependencies": {
     "@eslint/css": "^0.14.1",
